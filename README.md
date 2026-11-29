@@ -1,2 +1,6 @@
-# excel-sales-dashboard
-This project analyzes [type of data, e.g., customer sales transactions] using [tool used, e.g., SQL and Power BI] to identify key operational trends and provide data-driven recommendations for [business goal, e.g., improving customer retention].
+# Excel Sales Dashboard 🚧 In progress
+
+An interactive Excel dashboard analysing sales performance: revenue trends,
+top products and regional breakdowns, built with PivotTables, slicers and KPI cards.
+
+**Status:** workbook and screenshots coming soon.
